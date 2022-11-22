@@ -13,7 +13,7 @@
 * Logged in users can view products in their shopping carts.
 * Logged in users can add products to their shopping carts.
 * Logged in users can edit quantity and remove products from their shopping carts.
-## 4. Orders (CRUD)
+## 4. Orders (CRUD future)
 * Logged in users can view their order history.
 * Logged in users can checkout to place an order.
 * Logged in users can edit or delete their order within 60mins after the purchase.
