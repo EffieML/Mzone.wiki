@@ -27,4 +27,5 @@
 * Users can view products by category.
 ## 8. Favorite (bonus)
 * Users can save favorite products to their list.
+## 9. AWS (bonus)
 
