@@ -1,17 +1,17 @@
 # Welcome to the Mzone(Amazon clone) wiki!
 
-## [API Documentation]()
+## [API Documentation](https://github.com/EffieML/Mzone/wiki/API-Documentation)
 API routes used to interact with the database.
 
-## [Database Schema](a)
+## [Database Schema](https://github.com/EffieML/Mzone/wiki/Database-Schema)
 Schema of the SQlite3 database.
+![amazon](https://user-images.githubusercontent.com/103289506/203235623-fcc4138d-8d2e-4a8c-9c81-346e1ab96f07.png)
 
-
-## [Feature List]()
+## [Feature List](https://github.com/EffieML/Mzone/wiki/Feature-List)
 Details on the app features.
 
-## [Redux Store Shape](e)
+## [Redux Store Shape](https://github.com/EffieML/Mzone/wiki/Redux-Store-Shape)
 Pseudo code for the Redux store state.
 
-## [User Stories]()
+## [User Stories](https://github.com/EffieML/Mzone/wiki/User-Stories)
 User story described features for Mzone, from the perspective of an end user.
