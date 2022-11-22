@@ -8,7 +8,7 @@
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    * I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password).
     * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Log in
@@ -19,7 +19,7 @@
     * I would like the website to log me in upon successful completion of the log-in form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the log-in form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    * I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Demo User
@@ -33,35 +33,35 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to Eriscord home page.
+    * I can log out of my account and be redirected to Mzone home page.
       * So that I can easily log out to keep my information secure.
 
-## Server
+## Products
 
-### Create Server
+### Create Product
 
-* As a logged in user, I want to be able to create new server.
-  * When I click the add new server button:
-    * I can create and submit a new server form by providing a server icon and name.
+* As a logged in user, I want to be able to create a new product.
+  * When I click the add new product button on "My product" page:
+    * I can fill our and create a new product.
 
+### Viewing Product
 
-### Viewing Server
+* Without login, When I'm on the `/products` page:
+  * I want to be able to view all products from Mzone.
+* Without login, When I'm on the `/products/:id` page:
+  * I want to be able to view a specific product from Mzone.
+* As a logged in user, I want to be able to view all products I posted.
+  * When I'm on the `users/:id/products` page:
+    * I can view all products I posted and manage them. 
 
-* As a logged in user, I want to be able to view all servers I joined through server menu
-
-* As a logged in user, I want to be able to view a specific Server and its associated channels.
-  * When I'm on the `channels/:serverId/:channelId` page:
-    * I can view the content of all the channel messages.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the server.
-
-### Updating Server
+### Updating Product
 
 * As a logged in user, I want to be able to edit my Server by clicking the server icon at the top of the channel section.
   * When I'm on the update server form:
     * I can click "Setting" to make permanent changes to Server I have posted.
       * I can update the name and logo for my Server.
 
-### Deleting Server
+### Deleting Product
 
 * As a logged in user, I want to be able to delete my Server by clicking the server icon at the top of the channel section.
     * I can click "Delete Server" to permanently delete a Server I have posted.
