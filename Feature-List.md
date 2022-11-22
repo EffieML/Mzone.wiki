@@ -1,14 +1,14 @@
-###  Mzone, an Amazon clone, is the easiest way to talk over text. Talk, chat, hang out, and stay close with your friends and communities.
+###  Mzone, an Amazon clone, is an American multinational technology company focusing on e-commerce, cloud computing, digital streaming.
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
-* Users can use demo1 and demo2 logins to chat with each other.
-* Users can't use certain features without logging in (like create a server, a channel or send messages).
-* Logged in users are directed to their direct message page.
-* Logged out users are directed to a home page and need to login or signup.
-## 2. Server
-* Logged in users can create new servers.
-* Logged in users can edit and delete their own servers.
-* Each user can view all servers they joined.
+* Users can log in as a demo user.
+* Users can't use certain features without logging in (like add to cart, edit cart, checkout, view account and order history, or post reviews).
+* Logged in users are directed to Mzone home page, which listed all the products.
+* Logged out users are directed to Mzone home page.
+## 2. Products?
+* Logged in users can create a new product.?
+* Logged in users can edit and delete their products.?
+* User can view all product page and product detail page.
 ## 3. Channel
 * Each channel belongs to a server
 * Server owners can create a new channel.
