@@ -158,10 +158,18 @@
   * On any Mzone page: 
      * I can use keyword to search products in the search bar.
 
-## Search (bonus)
+## Category (bonus)
 
-### Search Products
+### Review Products by Category
 
-* Without logged in, I want to be able to search product based on their keyword.
+* Without logged in, I want to be able to review products based on different category.
   * On any Mzone page: 
-     * I can use keyword to search products in the search bar.
+     * I can select different category tab to review related products.
+
+## Favorite (bonus)
+
+### Add Products to My Favorite List
+
+* As a logged in user, I want to be able to add products to my favorite list.
+  * On product page: 
+     * I can click add favorite (heart) to add products to my favorite list.
