@@ -21,10 +21,10 @@
 * Logged in users can read product reviews.
 * Logged in users can post reviews for purchased products.
 * Logged in users can edit and delete their own reviews.
-## 6. Search (for future)
+## 6. Search (bonus)
 * Users can search products by entering keywords in search bar.
-## 7. Category (for future)
+## 7. Category (bonus)
 * Users can view products by category.
-## 8. Favorite (for future)
+## 8. Favorite (bonus)
 * Users can save favorite products to their list.
 
