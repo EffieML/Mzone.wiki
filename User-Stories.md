@@ -36,8 +36,7 @@
     * I can log out of my account and be redirected to Mzone home page.
       * So that I can easily log out to keep my information secure.
 
-## Products
-
+## Products 
 ### Create Product
 
 * As a logged in user, I want to be able to create a new product.
@@ -51,62 +50,118 @@
 * Without login, When I'm on the `/products/:id` page:
   * I want to be able to view a specific product from Mzone.
 * As a logged in user, I want to be able to view all products I posted.
-  * When I'm on the `users/:id/products` page:
+  * When I'm on the `/users/:id/products` page:
     * I can view all products I posted and manage them. 
 
 ### Updating Product
 
-* As a logged in user, I want to be able to edit my Server by clicking the server icon at the top of the channel section.
-  * When I'm on the update server form:
-    * I can click "Setting" to make permanent changes to Server I have posted.
-      * I can update the name and logo for my Server.
+* As a logged in user, I want to be able to edit my products.
+  * When I'm on the `/users/:id/products` page:
+    * I can click "Edit" to make changes to product I have posted.
+      * I can update the name, category, brand, price, etc. for my product.
 
 ### Deleting Product
 
-* As a logged in user, I want to be able to delete my Server by clicking the server icon at the top of the channel section.
-    * I can click "Delete Server" to permanently delete a Server I have posted.
+* As a logged in user, I want to be able to delete my products.
+  * When I'm on the `/users/:id/products` page:
+    * I can click "Delete" to make changes to product I have posted.
+      * I can remove my product.
 
-## Channel
+## Shopping Carts
 
-### Create Channels
+### Create - add items to my shopping cart
 
-* As a logged in user, I want to be able to create new channels for a server i own.
-  * When I click the add new channel button:
-    * I can create and submit a new channel form by providing a channel name.
+* As a logged in user, I want to be able to add products to my shopping cart.
+  * When I click the add to cart button on product page.
 
+### Viewing Shopping Cart
 
-### Viewing Channels
+* As a logged in user, I want to be able to view my shopping cart products.
+  * When I'm on the `/cart` page:
+    * I can view all products I added in my shopping cart. 
 
-* As a logged in user, I want to be able to view all channels for servers I joined through channel menu
+### Updating Shopping Cart
 
-* As a logged in user, I want to be able to view a specific channel.
-  * When I'm on the `channels/:serverId/:channelId` page:
-    * I can view the content of all the channel messages.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the channel.
+* As a logged in user, I want to be able to edit my shopping cart.
+  * When I'm on the `/cart` page:
+    * I can click "Edit" to make changes to product I added.
+      * I can update the quantity for the product.
 
-### Updating Channels
+### Deleting Product in Shopping Cart
 
-* As a logged in user, I want to be able to edit my channels by clicking the edit icon next to my channel name.
-  * When I'm on the update channel form:
-      * I can update the name and topic for my channel.
+* As a logged in user, I want to be able to delete product in cart.
+  * When I'm on the `/cart` page:
+    * I can click "Delete" to make changes to product I added.
+      * I can remove specific product in my shopping cart.
 
-### Deleting Channels
+## Orders
 
-* As a logged in user, I want to be able to edit my channels by clicking the edit icon next to my channel name.
-  * When I'm on the update channel form:
-      * I can click "Delete Channel" to permanently delete a Channel I have posted.
+### Create New Order
 
+* As a logged in user, I can place an order.
+  * When I am on the `/cart` page: 
+     * I can click checkout button to place an order.
 
-## Live chat:
-### Viewing and sending channel messages
+### Viewing Order History
 
-* As a logged in user, I want to be able to view and send channel messages for a specific channel.
-    * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the channel.
+* As a logged in user, I want to be able to view my orders history.
+  * When I'm on the `/users/:id/orders` page:
+    * I can view all orders I purchased previously. 
 
+### Updating Order
 
-## Direct messages:
-### Viewing and sending direct messages
+* As a logged in user, I want to be able to edit my order within certain time frame.
+  * When I'm on the `/users/:id/orders` page:
+    * I can click "Edit" to make changes to the products in my order.
+      * I can update the quantity for the product or remove the product.
 
-* As a logged in user, I want to be able to view and send direct messages to my friends.
-    * i can send messages through Direct Messages server or Server members menu.
-    * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the channel.
+### Deleting/Canceling Order
+
+* As a logged in user, I want to be able to cancel my order within certain time frame.
+  * When I'm on the `/users/:id/orders` page:
+    * I can click "Cancel order" to make changes to my order.
+      * I can cancel my order.
+
+## Reviews
+
+### Create New Review
+
+* As a logged in user, I want to be able to post review for product I purchased.
+  * When I am on the `/products/:id` page: 
+     * I can click leave a review button to add my review.
+
+### Viewing Product Reviews
+
+* Without logged in, I want to be able to view all products' reviews.
+  * When I'm on the `/products/:id` page:
+    * I can view all reviews for this product. 
+
+### Updating My Review
+
+* As a logged in user, I want to be able to edit my reviews.
+  * When I'm on the `/reviews` page:
+    * I can click "Edit" to make changes to the reviews I posted.
+      * I can change the review or add follow-up review for the product.
+
+### Deleting My Review
+
+* As a logged in user, I want to be able to remove my reviews.
+  * When I'm on the `/reviews` page:
+    * I can click "delete" to make changes to the reviews I posted.
+      * I can remove my review.
+
+## Search (bonus)
+
+### Search Products
+
+* Without logged in, I want to be able to search product based on their keyword.
+  * On any Mzone page: 
+     * I can use keyword to search products in the search bar.
+
+## Search (bonus)
+
+### Search Products
+
+* Without logged in, I want to be able to search product based on their keyword.
+  * On any Mzone page: 
+     * I can use keyword to search products in the search bar.
