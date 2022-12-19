@@ -1,2 +1,1 @@
-![amazon](https://user-images.githubusercontent.com/103289506/203350782-8445b26d-f619-473a-87e9-630bb5767f84.png)
-
+![mzone_data_schema](https://user-images.githubusercontent.com/103289506/208539491-757aee0c-4014-4604-b8db-cc0516a81725.png)
